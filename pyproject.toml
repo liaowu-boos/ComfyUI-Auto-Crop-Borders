@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-auto-crop-borders"
+description = "Auto crop continuous black borders from images"
+version = "1.0.0"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/liaowu-boos/ComfyUI-Auto-Crop-Borders"
+
+[tool.comfy]
+PublisherId = "liaowu"
+DisplayName = "Auto Crop Black Borders"
+Icon = ""
+includes = []
+
