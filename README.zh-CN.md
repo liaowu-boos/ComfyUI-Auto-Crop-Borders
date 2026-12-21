@@ -1,12 +1,22 @@
 # ComfyUI Auto Crop Borders
 
-[English](README.md) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
+![ComfyUI Image · Output IMAGE + MASK · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/badges.svg)
 
-## 概述
+裁掉图片四周的连续黑边，同时输出与原图等大的遮罩。白色区域标出保留的画面。
 
-用一个 ComfyUI 节点裁掉截图、扫描件或电影画面四周的连续黑边，同时保留原图尺寸的矩形遮罩。
+[安装方法](#安装方法) · [English](README.md) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
 
-![1920 × 1080 的画面去掉上下各 140 像素的黑边后得到 1920 × 800 的图片](./overview.svg)
+![湖面图片的输入、裁剪结果和与原图等大的黑白遮罩](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/result.png)
+
+**1920 × 1080 → 1920 × 800**。节点去掉上下各 140 像素的黑边，画面宽度和内容比例保持不变。
+
+## 工作流
+
+![Auto Crop Black Borders 输出裁好的图片和 BOX_MASK，后者经转换后可直接预览](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/workflow.jpg)
+
+[工作流 JSON](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/blob/da12170acb46e08211024748915332965fec7d7a/auto-crop.json) · [示例原图](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/blob/da12170acb46e08211024748915332965fec7d7a/alpine-lake.png) · [原图和工作流 ZIP](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/archive/da12170acb46e08211024748915332965fec7d7a.zip)
+
+将 `alpine-lake.png` 放进 `ComfyUI/input/`，导入工作流后选择这张图。保持 `threshold=10`、`padding=0`，运行后可以同时检查图片和遮罩。
 
 ## 功能特点
 

@@ -1,10 +1,22 @@
 # ComfyUI Auto Crop Borders
 
-Trim black bars from a still image and get a full-size mask showing exactly what remains.
+![ComfyUI Image · Output IMAGE + MASK · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/badges.svg)
+
+Remove black bars from a still image. Get the cropped picture and a mask that shows exactly which pixels you kept.
 
 [Quick start](#quick-start) · [Chinese guide](README.zh-CN.md) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
 
-![Removing 140-pixel bars above and below a 1920 × 1080 frame produces a 1920 × 800 image. The mask marks the retained area in white.](./overview.svg)
+![A lake scene before and after cropping, with the retained area shown in white on a full-size mask.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/result.png)
+
+**1920 × 1080 → 1920 × 800.** The node removes 140 pixels from the top and bottom without resizing the picture.
+
+## Workflow
+
+![Auto Crop Black Borders sends the picture to one preview and BOX_MASK through Convert Mask to Image to another.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/workflow.jpg)
+
+[Workflow JSON](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/blob/da12170acb46e08211024748915332965fec7d7a/auto-crop.json) · [Original image](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/blob/da12170acb46e08211024748915332965fec7d7a/alpine-lake.png) · [Image and workflow ZIP](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/archive/da12170acb46e08211024748915332965fec7d7a.zip)
+
+Save `alpine-lake.png` in `ComfyUI/input/`. Open the workflow, select the image and run it with `threshold=10` and `padding=0` to see both outputs.
 
 ## Quick start
 
