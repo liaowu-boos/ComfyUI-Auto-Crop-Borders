@@ -1,6 +1,6 @@
 # ComfyUI Auto Crop Borders
 
-[English](README.md) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
+[English](README.md) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
 
 ## 概述
 

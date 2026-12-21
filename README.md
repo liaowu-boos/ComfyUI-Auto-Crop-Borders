@@ -2,7 +2,7 @@
 
 Trim black bars from a still image and get a full-size mask showing exactly what remains.
 
-[Quick start](#quick-start) · [Chinese guide](README.zh-CN.md) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
+[Quick start](#quick-start) · [Chinese guide](README.zh-CN.md) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
 
 ![Removing 140-pixel bars above and below a 1920 × 1080 frame produces a 1920 × 800 image. The mask marks the retained area in white.](./overview.svg)
 
