@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="380" viewBox="0 0 1120 380" role="img" aria-labelledby="title desc">
+<title id="title">Remove letterboxing</title>
+<desc id="desc">A landscape with black bars, the cropped landscape, and the full-size white-on-black crop mask.</desc>
+<rect x="0" y="0" width="1120" height="380" rx="12" fill="#101518" stroke="none" stroke-width="1" />
+<circle cx="46" cy="39" r="6" fill="#ffaf81"/>
+<text x="64" y="45" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1.8" fill="#ffaf81" text-anchor="start" >AUTO CROP BORDERS</text>
+<text x="1078" y="46" font-size="18" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0" fill="#abb8b7" text-anchor="end" >Threshold 10    /    Padding 0</text>
+<path d="M40 72L1080 72" fill="none" stroke="#35413f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="111" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1.8" fill="#abb8b7" text-anchor="start" >SOURCE</text>
+<rect x="40" y="134" width="320" height="180" rx="0" fill="#000000" stroke="#434849" stroke-width="1" />
+<g transform="translate(40 157.333)">
+<rect x="0" y="0" width="320" height="133.333" rx="0" fill="#ffc181" stroke="none" stroke-width="1" />
+<circle cx="223" cy="44" r="30" fill="#ffe8ae"/>
+<path d="M0 48L52 68L92 35L146 79L175 53L240 96L320 44V120H0Z" fill="#e58158" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 63L65 91L94 70L156 99L212 78L248 98L320 59V126H0Z" fill="#834e56" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 118L88 98L152 110L197 100L220 106L320 79V133.333H0Z" fill="#28364b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M130 103Q202 122 132 133.33H185Q237 124 130 103Z" fill="#ffa87b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34 36l7 3 6 -6 M50 30l7 3 6 -6 M273 43l7 3 6 -6" fill="none" stroke="#703d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="40" y="351" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing="0" fill="#f7f8f2" text-anchor="start" >1920 × 1080</text>
+<text x="400" y="111" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1.8" fill="#ffaf81" text-anchor="start" >CROPPED IMAGE</text>
+<g transform="translate(400 157.333)">
+<rect x="0" y="0" width="320" height="133.333" rx="0" fill="#ffc181" stroke="none" stroke-width="1" />
+<circle cx="223" cy="44" r="30" fill="#ffe8ae"/>
+<path d="M0 48L52 68L92 35L146 79L175 53L240 96L320 44V120H0Z" fill="#e58158" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 63L65 91L94 70L156 99L212 78L248 98L320 59V126H0Z" fill="#834e56" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 118L88 98L152 110L197 100L220 106L320 79V133.333H0Z" fill="#28364b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M130 103Q202 122 132 133.33H185Q237 124 130 103Z" fill="#ffa87b" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M34 36l7 3 6 -6 M50 30l7 3 6 -6 M273 43l7 3 6 -6" fill="none" stroke="#703d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="400" y="351" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing="0" fill="#f7f8f2" text-anchor="start" >1920 × 800</text>
+<path d="M400 134L720 134" fill="none" stroke="#64747c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M400 314L720 314" fill="none" stroke="#64747c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="720" y="351" font-size="19" font-family="Arial" font-weight="500" letter-spacing="0" fill="#ffaf81" text-anchor="end" >−140 px per bar</text>
+<text x="760" y="111" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1.8" fill="#abb8b7" text-anchor="start" >BOX MASK</text>
+<rect x="760" y="134" width="320" height="180" rx="0" fill="#000000" stroke="#434849" stroke-width="1" />
+<g transform="translate(760 157.333)">
+<rect x="0" y="0" width="320" height="133.333" rx="0" fill="#fff" stroke="none" stroke-width="1" />
+</g>
+<text x="760" y="351" font-size="23" font-family="Arial, Helvetica, sans-serif" font-weight="600" letter-spacing="0" fill="#f7f8f2" text-anchor="start" >1920 × 1080</text>
+</svg>
