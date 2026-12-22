@@ -1,10 +1,10 @@
 # ComfyUI Auto Crop Borders
 
-![ComfyUI Image · Output IMAGE + MASK · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/badges.svg)
+[![English](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@f5220f2a4b3526c5b3423a1020642dbcede0d2b3/lang-en-active.svg)](#comfyui-auto-crop-borders "English") [![简体中文](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@f5220f2a4b3526c5b3423a1020642dbcede0d2b3/lang-zh.svg)](README.zh-CN.md#comfyui-自动裁剪黑边 "切换到简体中文") &nbsp; ![ComfyUI Image · Output IMAGE + MASK · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/badges.svg)
 
 Remove black bars from a still image. Get the cropped picture and a mask that shows exactly which pixels you kept.
 
-[Quick start](#quick-start) · [Chinese guide](README.zh-CN.md) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
+[Quick start](#quick-start) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
 
 ![A lake scene before and after cropping, with the retained area shown in white on a full-size mask.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/result.png)
 
