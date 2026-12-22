@@ -1,0 +1,242 @@
+{
+  "last_node_id": 5,
+  "last_link_id": 4,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "LoadImage",
+      "pos": [
+        0,
+        100
+      ],
+      "size": [
+        320,
+        310
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            1
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": [],
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "alpine-lake.png"
+      ],
+      "color": "#283447",
+      "bgcolor": "#1e2735",
+      "title": "加载图像"
+    },
+    {
+      "id": 2,
+      "type": "AutoCropBlackBorders",
+      "pos": [
+        390,
+        125
+      ],
+      "size": [
+        290,
+        120
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            2
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "BOX_MASK",
+          "type": "MASK",
+          "links": [
+            3
+          ],
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "AutoCropBlackBorders"
+      },
+      "widgets_values": [
+        10,
+        0
+      ],
+      "color": "#194643",
+      "bgcolor": "#16302f",
+      "title": "自动裁剪黑边"
+    },
+    {
+      "id": 3,
+      "type": "PreviewImage",
+      "pos": [
+        795,
+        0
+      ],
+      "size": [
+        355,
+        223
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 2
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": [],
+      "title": "裁剪结果",
+      "color": "#283447",
+      "bgcolor": "#1e2735"
+    },
+    {
+      "id": 4,
+      "type": "MaskToImage",
+      "pos": [
+        410,
+        337
+      ],
+      "size": [
+        240,
+        55
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "mask",
+          "type": "MASK",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            4
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MaskToImage"
+      },
+      "widgets_values": [],
+      "color": "#283447",
+      "bgcolor": "#1e2735",
+      "title": "将遮罩转为图像"
+    },
+    {
+      "id": 5,
+      "type": "PreviewImage",
+      "pos": [
+        795,
+        292
+      ],
+      "size": [
+        355,
+        252
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 4
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": [],
+      "title": "裁剪遮罩",
+      "color": "#283447",
+      "bgcolor": "#1e2735"
+    }
+  ],
+  "links": [
+    [
+      1,
+      1,
+      0,
+      2,
+      0,
+      "IMAGE"
+    ],
+    [
+      2,
+      2,
+      0,
+      3,
+      0,
+      "IMAGE"
+    ],
+    [
+      3,
+      2,
+      1,
+      4,
+      0,
+      "MASK"
+    ],
+    [
+      4,
+      4,
+      0,
+      5,
+      0,
+      "IMAGE"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 1.0,
+      "offset": [
+        110,
+        165
+      ]
+    }
+  },
+  "version": 0.4
+}
