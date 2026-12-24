@@ -4,7 +4,7 @@
 
 Remove black bars from a still image. Get the cropped picture and a mask that shows exactly which pixels you kept.
 
-[Quick start](#quick-start) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
+[Quick start](#quick-start) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
 
 ![A lake scene before and after cropping, with the retained area shown in white on a full-size mask.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@da12170acb46e08211024748915332965fec7d7a/result.png)
 

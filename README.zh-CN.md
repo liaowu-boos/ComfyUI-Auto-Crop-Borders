@@ -4,7 +4,7 @@
 
 裁掉图片四周的连续黑边，同时输出与原图等大的遮罩。白色区域标出保留的画面。
 
-[安装方法](#安装方法) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
+[安装方法](#安装方法) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Auto-Crop-Borders/issues)
 
 ![湖面图片的输入、裁剪结果和与原图等大的黑白遮罩](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Auto-Crop-Borders@f5220f2a4b3526c5b3423a1020642dbcede0d2b3/result.zh-CN.png)
 
